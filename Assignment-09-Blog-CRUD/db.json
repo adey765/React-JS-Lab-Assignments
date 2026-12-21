@@ -1,0 +1,21 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "Why Learn React?",
+      "author": "Rahul",
+      "category": "Education",
+      "content": "React is a popular JavaScript library used to build interactive user interfaces.",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "My Journey with React",
+      "author": "Ankita",
+      "category": "Technology",
+      "content": "I am learning React and building my first blog application using React, Axios and JSON Server.",
+      "date": "2026-12-21",
+      "id": "GCH60DTrzQ0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
